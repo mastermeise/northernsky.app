@@ -16,6 +16,7 @@ Marketing and legal site for **Northern Sky**, a morning check-in for iPhone (th
 | `did-you.html` | The morning-after question, for the long-tail phrase "an app that asks if you did what you said you would". |
 | `one-thing.html` | Why one question, not a list. |
 | `five-minute-journal-alternative.html` | Honest comparison with the Five Minute Journal app; the proven "alternative to X" page type. Facts about their app are from its App Store listing, September 2026; re-check when it changes. |
+| `ig.html` | `northernsky.app/ig`, the short link in @northernskyapp's Instagram profile. Goes straight to the App Store with `ct=instagram` and sends its own GoatCounter visit, because `count.js` would load too late. Left out of the sitemap, the footers and search (`noindex`). Another channel that needs a short link gets its own copy with its own token. Added 2026-12-30. |
 | `sitemap.xml`, `robots.txt` | Submit the sitemap to Google Search Console and Bing Webmaster Tools (Brian's accounts) once; re-check `site:northernsky.app` at 30 and 90 days. |
 | `site.css` | One stylesheet for every page. |
 | `store.js` | The per-channel campaign handler for the App Store link; loaded by every page that carries the link. See below. |
